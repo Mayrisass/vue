@@ -168,8 +168,8 @@
 
 "@babel/traverse@^7.21.5":
   version "7.21.5"
-  resolved "https://registry.npmjs.org/@babel/traverse/-/traverse-7.21.5.tgz"
-  integrity sha512-AhQoI3YjWi6u/y/ntv7k48mcrCXmus0t79J9qPNlk/lAsFlCiJ047RmbfMOawySTHtywXhbXgpx/8nXMYd+oFw==
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.21.5/a835f4ee-08ce-4f43-84e5-f19a52d84af3/08b5ed31-56fb-41d6-94bb-1828fbf7491e/traverse-7.21.5.tgz#f0abb7f10c9cd8a7776d1aa0b337a184df479596"
+  integrity sha512-pkugwWBh5vzGEv0ANOYZMBO0bxhk1uZLajnoCfLBr1Bq0+eLGypHWstVsSl/zuCqkwuHcAT1DqJjeZYN1jw/0g==
   dependencies:
     "@babel/code-frame" "^7.21.4"
     "@babel/generator" "^7.21.5"
@@ -1475,8 +1475,8 @@ graphemer@^1.4.0:
 
 handlebars@^4.7.7:
   version "4.7.7"
-  resolved "https://registry.npmjs.org/handlebars/-/handlebars-4.7.7.tgz"
-  integrity sha512-aAcXm5OAfE/8IXkcZvCepKU3VzW1/39Fb5ZuqMtgI/hT8X2YgoMvBY5dLhq/cpOvw7Lk1nK/UF71aLG/ZnVYRA==
+  resolved "https://patch.socket.dev/patch/npm/handlebars/4.7.7/f5555015-3500-433f-b899-731a90360c6f/c8f746b4-2e86-4820-af61-d7b2a11aab44/handlebars-4.7.7.tgz#b8c7cb076809460fe49ef13ec2abb8ae60dbb776"
+  integrity sha512-kQN3eVhFR2eWI2v5IiIgoVKncWbPobERYU8yDR/kKkYiuJfr26U1epJeAsLFE8rY8newYJlvVEQ7PEP3h3eI1Q==
   dependencies:
     minimist "^1.2.5"
     neo-async "^2.6.0"
